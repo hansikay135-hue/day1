@@ -1,0 +1,11 @@
+Uses of Git:
+
+Maintains complete project history
+Helps developers work together easily
+Prevents loss of old source code
+Supports branch creation for new features
+Makes debugging easier
+Allows reverting to previous versions
+Useful for open-source and team projects
+Basic Git Commands
+git init
